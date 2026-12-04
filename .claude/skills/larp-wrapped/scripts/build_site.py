@@ -92,7 +92,7 @@ def main():
                 .replace("__DESC__", e(desc)).replace("<!--SHARE_META-->", meta)
                 .replace("__V__", version))
     (out / "index.html").write_text(page, encoding="utf-8")
-    for f in ("styles.css", "app.js"):
+    for f in ("styles.css", "app.js", "favicon.svg"):
         shutil.copy2(THEME / f, out / f)
     print(f"Wrote {out}/index.html (+styles.css, app.js), version {version}; share designs {designs}")
     if not site_url:
@@ -105,6 +105,7 @@ def main():
         (out / "share" / f"{d}.html").write_text(f"""<!doctype html>
 <html lang="{e(lang)}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -121,6 +122,15 @@ def main():
     if not chrome:
         print("  warn: Chrome not found — share images not rendered")
         return
+    # 180×180 home-screen icon from the SVG favicon
+    icon = out / "apple-touch-icon.png"
+    # headless Chrome has a minimum window width, so render large and scale down
+    subprocess.run([chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
+                    "--window-size=512,512", "--default-background-color=1B1F6BFF", f"--screenshot={icon}", (out / "favicon.svg").as_uri()],
+                   capture_output=True, text=True, timeout=60)
+    if icon.exists() and shutil.which("sips"):
+        subprocess.run(["sips", "-z", "180", "180", str(icon)], capture_output=True)
+    print(f"  {'rendered' if icon.exists() else 'FAILED'} apple-touch-icon.png (180×180)")
     jobs = []
     for d in designs:
         jobs.append((out / "share" / f"story-{d}.png", "story", (1080, 1920), d))
