@@ -1,5 +1,5 @@
 window.WRAPPED_DATA = {
-  "generated_at": "2026-12-04T20:59:41",
+  "generated_at": "2026-12-04T22:26:36",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -11,7 +11,7 @@ window.WRAPPED_DATA = {
     "attendees": "full",
     "photos": true
   },
-  "site_url": "https://gandi24.github.io/larp-wrapped/",
+  "site_url": "https://gandi.larp-wrapped.pl/",
   "share_designs": [
     7,
     5,

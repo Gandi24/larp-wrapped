@@ -2,7 +2,7 @@
 
 A Spotify-Wrapped-style recap of a year of larps — a static, tap-through story site.
 
-**Live:** https://gandi24.github.io/larp-wrapped/
+**Live:** https://gandi.larp-wrapped.pl/
 
 ## How it's made
 

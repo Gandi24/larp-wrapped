@@ -395,9 +395,11 @@
             <span class="pos">${i + 1}</span><span class="name">${esc(names[i])}</span>
             <span class="val">${esc(fmt(n))} ${esc(plural(n, s.valueLabel))}${v2}</span></li>`;
         }
-        if (s.style === "tiles") {
+        if (s.style === "tiles") {           // same anatomy as stats tiles: one big figure + name with one detail line
           const tc = s.tileCw || ["magenta", "sodium", "ice", "violet"];
-          return `<li class="r cw-${tc[i % tc.length]}" style="--i:${i + 1}">${inner}</li>`;
+          const meta = [`${fmt(n)} ${plural(n, s.valueLabel)}`].concat(typeof n2 === "number" ? [`${fmt(n2)} ${plural(n2, s.value2Label)}`] : []).join(", ");
+          return `<li class="r cw-${tc[i % tc.length]}" style="--i:${i + 1}"><span class="pos">${i + 1}</span>
+            <span class="nm"><span class="name">${esc(names[i])}</span><span class="meta">${esc(meta)}</span></span></li>`;
         }
         return r(i + 1, inner, "li");
       }).join("");

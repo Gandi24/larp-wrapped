@@ -50,6 +50,7 @@ def og_meta(url: str, image: str, version: str) -> str:
         f'<meta property="og:image" content="{e(image)}?v={version}">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
+        '<meta property="og:image:type" content="image/png">',
         f'<meta name="twitter:image" content="{e(image)}?v={version}">',
     ])
 
@@ -83,7 +84,9 @@ def main():
     e = html.escape
 
     # main page
-    meta = og_meta(site_url, f"{site_url}share/og.png", version) if site_url else ""
+    locale = {"pl": "pl_PL", "en": "en_US"}.get(lang[:2], lang)
+    extra = f'\n<meta property="og:locale" content="{e(locale)}">\n<meta property="og:image:alt" content="{e(title)}">'
+    meta = (og_meta(site_url, f"{site_url}share/og.png", version) + extra) if site_url else ""
     page = (THEME / "index.html").read_text(encoding="utf-8")
     page = (page.replace("__LANG__", e(lang)).replace("__TITLE__", e(title))
                 .replace("__DESC__", e(desc)).replace("<!--SHARE_META-->", meta)

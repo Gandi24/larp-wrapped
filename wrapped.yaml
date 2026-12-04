@@ -25,7 +25,7 @@ output: site                 # folder the static site is generated into
 
 # Public address once published (GitHub Pages), e.g. https://<user>.github.io/<repo>/
 # Needed for Facebook/Messenger link previews.
-site_url: "https://gandi24.github.io/larp-wrapped/"
+site_url: "https://gandi.larp-wrapped.pl/"
 
 # Pin highlights to a specific larp folder (overrides the computed pick, e.g. to break a tie)
 highlights:

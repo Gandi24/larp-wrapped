@@ -34,7 +34,7 @@ window.WRAPPED_STORY = {
   ui: {
     station: "LARP Wrapped {period}",
     slideOf: "Segment {n} z {total}",
-    tapHint: "Stuknij, żeby przełączyć",
+    tapHint: "Stuknij, żeby przejść dalej",
     revealHint: "Stuknij, żeby zgadnąć",
     share: "Udostępnij",
     shareTitle: "Udostępnij swój rok", close: "Zamknij",
@@ -84,8 +84,8 @@ window.WRAPPED_STORY = {
   slides: [
     // ── warm intro ──────────────────────────────────────────
     { type: "intro", cw: "ultra", photo: "2026-04-10-igrzyska-smierci-los-ktory-nie-sprzyja",
-      headline: "{player.name}, Twój rok w larpach jest na antenie",
-      sub: "Podkręć głośność. Wchodzimy IC." },
+      headline: "{player.name}, oto Twój larpowy rok {period}",
+      sub: "{plural:totals.larps|larp|larpy|larpów} i {plural:totals.characters|postać|postacie|postaci}. Zobaczmy, kim byłeś w tym roku." },
 
     { type: "game", cw: "sodium", slug: "@highlights.first",
       kicker: "Pierwszy larp roku",
@@ -112,7 +112,7 @@ window.WRAPPED_STORY = {
     { type: "ranking", cw: "violet", style: "tiles", tileCw: ["sodium", "ice", "magenta"], items: "top.genres", limit: 3, labelKind: "genres",
       value: "count", valueLabel: ["larp", "larpy", "larpów"],
       headline: "Gatunek roku: {label:top.genres.0.name}",
-      sub: "{top.genres.0.count} z {totals.larps} larpów. Twoja stała częstotliwość." },
+      sub: "{top.genres.0.count} z {totals.larps} larpów. Emocje ponad wszystko." },
 
     { type: "cards", cw: "ultra",
       headline: "{totals.characters} postaci, jedna twarz",
