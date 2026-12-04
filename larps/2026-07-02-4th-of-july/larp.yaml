@@ -1,0 +1,63 @@
+# ── The game ─────────────────────────────────────────────────
+title: "4th of July"
+start_date: 2026-07-02
+end_date: 2026-07-05
+organizer: "LarpVenture"
+location:
+  venue: "Ośrodek Iłki"
+  city: "Swolszewice"
+  country: "Poland"
+genres: [americana, drama]
+format: blockbuster
+player_count: 70
+hours_in_game: 28                      # Fri 15:00 → Sat 19:00, through the night
+travel_km: 480                         # Kraków ↔ Swolszewice round trip (estimate)
+
+# ── You ──────────────────────────────────────────────────────
+role: organizer                        # co-director (reżyseria) + NPC
+character:
+  name: "Armana"
+  faction: "NPC"
+  archetype: merchant
+  description: "A drug dealer doing shady business with the Red Cap crew."
+  fate: other                          # got tricked, got angry, walked out on them
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 7
+intensity: 7
+moments:
+  - "The Red Cap gang sold rocks painted blue instead of drugs."
+  - "Armana got played, got angry, and walked out on the Red Caps."
+  - "2 AM: pulled Pablo Papel out for an illegal job, rolling a barrel of chemicals into the lake."
+lesson: "Stay calm and keep good people around you, and you'll get through anything."
+funniest: "Rocks painted blue, sold as the real thing."
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Eldarion", relation: co-organizer, note: "co-director" }
+  - { name: "Bartosz B.", relation: co-organizer, note: "co-director" }
+  - { name: "Luna", relation: co-organizer, note: "crew" }
+  - { name: "Krzysztof", relation: co-organizer, note: "crew" }
+  - { name: "Jakub K.", relation: co-organizer, note: "crew" }
+  - { name: "Anna Ko.", relation: co-organizer, note: "crew" }
+  - { name: "Marcin S.", relation: co-organizer, note: "crew" }
+  - { name: "Przemysław K.", relation: co-organizer, note: "crew" }
+  - { name: "Meg", relation: co-organizer, note: "crew" }
+  - { name: "Panda", character: "Josette Theriot", relation: co-organizer, note: "crew; played Josette, a herbalist" }
+  - { name: "Jędrzej", relation: co-organizer, note: "crew" }
+  # Players
+  - { name: "Maximilian", character: "Dwayne Turner", relation: rival, note: "Red Caps — gang leader" }
+  - { name: "Tibor", character: "Cal Dixon", relation: rival, note: "Red Caps — thug" }
+  - { name: "Diana", character: "Loribelle Boyd", relation: rival, note: "Red Caps — ambitious chick" }
+  - { name: "Siiri", character: "Hoyt Vaughn", relation: rival, note: "Red Caps — boss' right-hand man" }
+  - { name: "Arthur S.", character: "Lester Clayton", relation: rival, note: "Red Caps — convict on parole" }
+  - { name: "Natalia Ch.", character: "Vanity Warren", note: "tough chick" }
+  - { name: "Piotr", character: "Pablo Papel", relation: ally, note: "immigrant — the 2 AM barrel job" }
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - { file: photos/01.png, caption: "Armana, open for business.", credit: "Maciej Margielski", focus: "65% 40%", cover: true }
+  - { file: photos/02.png, caption: "Counting the Red Caps' money.", credit: "Maciej Margielski", focus: "40% 45%" }
+  - { file: photos/03.png, caption: "Directing mode.", credit: "Maciej Margielski", focus: "52% 40%" }
+  - { file: photos/04.png, caption: "The LarpVenture crew.", credit: "Maciej Margielski", focus: "50% 40%" }
+  - { file: photos/05.png, caption: "Caps on, flag up.", focus: "50% 60%" }

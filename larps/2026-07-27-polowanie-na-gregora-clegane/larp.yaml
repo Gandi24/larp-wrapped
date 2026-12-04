@@ -1,0 +1,53 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Polowanie na Gregor'a Clegane'a"
+start_date: 2026-07-27
+organizer: "Michał B."
+event: "Fornost"
+location:
+  city: "Czatachowa"
+  country: "Poland"
+travel_km: 220                         # Kraków ↔ Czatachowa round trip (estimate)
+genres: [fantasy, action]
+format: one-shot
+player_count: 20
+hours_in_game: 4
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Olyvar Zerwany Łańcuch"
+  faction: "Dorne (no house)"
+  archetype: healer
+  description: "A houseless Dornishman called the Broken Chain, the healer of a band hunting the Mountain."
+  fate: died
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 5
+intensity: 6
+moments:
+  - "The hunting party went after the Mountain. His men cut down every one of us."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 3                       # your character sheet
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Michał B.", relation: organizer }
+  - { name: "Famos", note: "fellow hunter" }
+  - { name: "Małgosia", note: "fellow hunter" }
+  - { name: "Wero", note: "fellow hunter" }
+  - { name: "Azbest", note: "fellow hunter" }
+  - { name: "Martyna K.", note: "fellow hunter" }
+
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - { file: photos/01.png, caption: "A last word under the noose.", credit: "Dariusz Majchrowicz", focus: "50% 35%", cover: true }
+  - { file: photos/02.png, caption: "Field medicine, Westeros style.", credit: "Dariusz Majchrowicz", focus: "42% 40%" }
+  - { file: photos/03.png, caption: "Keeping watch.", credit: "Dariusz Majchrowicz", focus: "45% 35%" }
+  - { file: photos/04.png, caption: "The hunting party.", credit: "Dariusz Majchrowicz", focus: "75% 40%" }
+  - { file: photos/05.png, caption: "Rope for the hunt.", credit: "Dariusz Majchrowicz", focus: "28% 50%" }
+  - { file: photos/06.png, caption: "Checking the supplies.", credit: "Dariusz Majchrowicz", focus: "55% 40%" }
+  - { file: photos/07.png, caption: "Before the gallows.", credit: "Dariusz Majchrowicz", focus: "40% 30%" }
+  - { file: photos/08.png, caption: "Last meal before the hunt.", credit: "Dariusz Majchrowicz", focus: "40% 40%" }

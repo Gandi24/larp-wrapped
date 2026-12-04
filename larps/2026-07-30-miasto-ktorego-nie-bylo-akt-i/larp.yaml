@@ -1,0 +1,47 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Miasto, którego nie było – Akt I: Za Garść Mithrilu"
+start_date: 2026-07-30
+end_date: 2026-08-01
+organizer: "Famos"                     # coordinator
+event: "Fornost"
+campaign: "Miasto, którego nie było"     # series; for you a one-off weekend
+location:
+  city: "Czatachowa"
+  country: "Poland"
+travel_km: 0                           # same Fornost trip as Polowanie (counted there)
+genres: [fantasy, adventure]
+format: weekend
+player_count: 100
+hours_in_game: 20                      # Thu 17–22 + Fri 10–22 + Sat 10–13
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Éadric syn Harlada"
+  faction: "Rohirrim"
+  archetype: leader                    # wódz
+  description: "Strong, brave and proud of Rohan. A bit grumpy, but always loyal to his family and his people."
+  fate: other                          # fled with the outlaw Umarandil
+  quote: "Nowa ziemia, nowa władza, nasza kultura."
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 7.5
+intensity: 6
+moments:
+  - "Éadric moved against the villains. After one was executed, he took his family and fled with Umarandil, a wanted outlaw."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 4                       # your character sheet
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Famos", relation: organizer, note: "coordinator" }
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - { file: photos/01.png, caption: "A bit grumpy. Always loyal.", credit: "Dariusz Majchrowicz", focus: "43% 35%", cover: true }
+  - { file: photos/02.png, caption: "Éadric, son of Harlad.", credit: "Dariusz Majchrowicz", focus: "67% 40%" }
+  - { file: photos/03.png, caption: "Taking action against the villains.", credit: "Dariusz Majchrowicz", focus: "50% 35%" }
+  - { file: photos/04.png, caption: "Planning over the map.", credit: "Dariusz Majchrowicz", focus: "58% 40%" }
+  - { file: photos/05.png, caption: "New land, new power.", credit: "Dariusz Majchrowicz", focus: "35% 35%" }

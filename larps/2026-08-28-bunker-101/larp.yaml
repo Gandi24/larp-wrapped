@@ -1,0 +1,55 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Bunker 101"
+start_date: 2026-08-28
+end_date: 2026-08-30
+organizer: "Chaos League"
+location:
+  venue: "Bunker Soratte"
+  city: "Sant'Oreste"
+  country: "Italy"
+travel_km: 2150                        # flew Kraków ↔ Rome (estimate)
+genres: [post-apo, drama]
+format: blockbuster
+player_count: 125
+hours_in_game: 31                      # Fri 18–23 + Sat 10–23 + Sun 10–23
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Toyoda"
+  faction: "TerraThree family"
+  archetype: trickster                 # mastermind / manipulator
+  description: "A mastermind who pushed and manipulated people toward the results he wanted."
+  fate: transformed                    # politician → scientist; the bunker survived
+  quote: "We need to sync the clocks. Everything needs to be precise."
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 9.5
+intensity: 9
+moments:
+  - "The best larp politics ever: three parties, a chairman, two laws signed in 90 minutes that changed life in the bunker."
+  - "Core Ops: a 200-page technical manual to find which commands to type into the computer."
+  - "The bunker survived. Toyoda quit politics and gave his life to science."
+  - "He broke his union to stay focused on that goal."
+  - "Marked red: lowest score, first to be extracted. He learned to embrace it."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 10                       # your character sheet
+  manual_pages: 200                    # Core Ops manual length
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Rynn" }
+  - { name: "Kuba R." }
+
+
+# ── Photos (8 near-duplicates in photos/unused/, not published) ──
+photos:
+  - { file: photos/01.png, caption: "Toyoda, TerraThree.", focus: "45% 0%", cover: true }
+  - { file: photos/02.png, caption: "The council chamber.", focus: "50% 55%" }
+  - { file: photos/03.png, caption: "Marilyn mainframe: awaiting command.", focus: "55% 50%" }
+  - { file: photos/04.png, caption: "Toyoda's file: psychological levers and pressure points.", focus: "40% 50%" }
+  - { file: photos/05.png, caption: "The library tunnel.", focus: "50% 50%" }
+  - { file: photos/06.png, caption: "The bunker salon.", focus: "30% 50%" }
+  - { file: photos/07.png, caption: "Bunker radio, on air.", focus: "40% 45%" }

@@ -1,0 +1,73 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Czy Aniołowie Piją Whisky"
+start_date: 2026-03-01
+organizer: "Poręcki"
+location:
+  venue: "Południk 2.0"
+  city: "Warszawa"
+  country: "Poland"
+travel_km: 0                           # same Warsaw trip as Pstryk (counted there)
+genres: [drama]
+format: chamber
+run: "Run 1 — Sunday morning"
+player_count: 11
+hours_in_game: 5
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Guru Fatim"
+  faction: "Kult Fatim"
+  archetype: mystic
+  description: "Kuzyn Beaty oraz założyciel i duchowy przewodnik kultu Fatim."
+  fate: survived
+  quote: "Wyczuwam negatywną aurę."
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8
+intensity: 7.5
+moments:
+  - "A husband yelled at his wife — Guru Fatim calmly diagnosed it as bad energy."
+  - "Played the handpan live — the cult had its own soundtrack."
+  - "Played Guru Fatim deeply, shamelessly manipulative."
+  - "Guru Fatim lived happily ever after — with two devotees of his own cult."
+lesson: "It's fun to play to lose."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 2                       # your character sheet
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Poręcki", relation: organizer }
+  - { name: "Shonsu", character: "Daniel Szczęsny", relation: other, note: "the yelling husband — bad energy, diagnosed" }
+  - { name: "Noela", character: "Anna Szczęsna", relation: other, note: "Daniel's wife" }
+  - { name: "Artur", character: "Radek Gerber" }
+  - { name: "Zuza", character: "Wiola Gerber", relation: lover, note: "cult devotee — happily ever after" }
+  - { name: "Ania", character: "Ada Mróz", relation: lover, note: "cult devotee — happily ever after" }
+  - { name: "Antonina", character: "Beata Szezla", relation: family, note: "police officer, Guru's cousin" }
+  - { name: "Martyna Z.", character: "Antonina Baczyńska" }
+  - { name: "Zonia", character: "Marta Baczyńska" }
+  - { name: "Kuba", character: "Adam Hoffman" }
+  - { name: "Aleksander", character: "Robert Tymanowicz" }
+
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - file: photos/04.png
+    caption: "The cult's live soundtrack."
+    credit: "Maciej Margielski"
+    focus: "45% 45%"
+    cover: true
+  - file: photos/02.png
+    caption: "Sensing the aura."
+    credit: "Maciej Margielski"
+    focus: "30% 40%"
+  - file: photos/01.png
+    caption: "Guru Fatim holds court."
+    credit: "Maciej Margielski"
+    focus: "52% 45%"
+  - file: photos/03.png
+    caption: "Among the faithful."
+    credit: "Maciej Margielski"
+    focus: "58% 40%"

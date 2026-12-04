@@ -1,0 +1,55 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Goodnight Miami"
+start_date: 2026-11-20
+organizer: "Gandi"
+event: "Krak-ON"
+location:
+  city: "Kraków"
+  country: "Poland"
+travel_km: 0                           # home city
+website: "https://goodnight-miami.com"
+genres: [horror, drama]                # larp-audycja; inspired by Pontypool, 1-800-Oświecenie, REC
+format: chamber
+player_count: 5
+hours_in_game: 3                       # the broadcast: 9 PM to midnight
+pitch: "A larp-broadcast. Five people keep a remote radio station on air while, tonight, Miami won't sleep peacefully."
+
+# ── You ──────────────────────────────────────────────────────
+role: organizer
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8.5
+intensity: 8.5
+moments:
+  - "A mother in the evacuation line called in: should she hide her daughter's fever?"
+  - "First run ever, no playtest, and it held together beautifully."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  pages_written: 89                    # pages of materials
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  # Players
+  - { name: "Shonsu", relation: player }
+  - { name: "Panda", relation: player }
+  - { name: "Łucja", relation: player }
+  - { name: "Jechane", relation: player }
+  - { name: "Orzech", relation: player }
+  # Team
+  - { name: "Eldarion", relation: co-organizer, note: "project support" }
+  - { name: "Piotr G.", relation: co-organizer, note: "tech support" }
+  - { name: "Ivellios", relation: co-organizer, note: "tech support" }
+  - { name: "Ida", relation: co-organizer, note: "larp care" }
+  - { name: "Małgosia", relation: co-organizer, note: "NPC" }
+  - { name: "Wero", relation: co-organizer, note: "NPC" }
+  - { name: "Marek", relation: co-organizer, note: "NPC" }
+  - { name: "Sharp", relation: co-organizer, note: "NPC" }
+  - { name: "Luna", relation: co-organizer, note: "NPC" }
+  - { name: "Olca", relation: co-organizer, note: "NPC" }
+  - { name: "Bartosz B.", relation: co-organizer, note: "NPC" }
+
+
+# ── Photos (professional photos coming — add via /larp-wrapped-prep edit 2026-11-20-goodnight-miami) ──
+photos:
+  - { file: photos/01.png, caption: "Radio Lighthouse, signing off.", focus: "50% 40%", cover: true }

@@ -1,0 +1,74 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Pstryk"
+start_date: 2026-02-28
+organizer: "Gandi, Eldarion & Ponczo"
+location:
+  venue: "Południk 2.0"
+  city: "Warszawa"
+  country: "Poland"
+travel_km: 580                         # Kraków ↔ Warszawa round trip (estimate)
+genres: [drama, parallel-universes, mystery]
+format: chamber
+player_count: 24                       # 2 runs × 12
+hours_in_game: 10                      # 2 runs × ~5 h
+pitch: "A game about consequences, not decisions. A New Year's coin flip — and you wake up a year later."
+
+# ── You ──────────────────────────────────────────────────────
+role: organizer
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8.5                            # run 1: 8, run 2: 9
+intensity: 8
+moments:
+  - "Gold's romantic drama, played by Poręcki, stole the show."
+  - "Silver, played by real sisters Lidka & Emilka, one in each universe. Perfect."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  runs: 2
+  pages_written: 57
+  coins_flipped: 24
+
+# ── Soundtrack ───────────────────────────────────────────────
+soundtrack:
+  - title: "What's Up?"
+    artist: "4 Non Blondes"
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+# Room 1 / Room 2 = the two parallel universes.
+attendees:
+  - { name: "Eldarion", relation: co-organizer }
+  - { name: "Ponczo", relation: co-organizer }
+  # Run 1
+  - { name: "Michał S.", character: "Gold", relation: player, note: "run 1 · room 1" }
+  - { name: "Shady Waly", character: "Gold", relation: player, note: "run 1 · room 2" }
+  - { name: "Lidka", character: "Silver", relation: player, note: "run 1 · room 1 — sister of Emilka" }
+  - { name: "Emilka", character: "Silver", relation: player, note: "run 1 · room 2 — sister of Lidka" }
+  - { name: "Martyna N.", character: "Grey", relation: player, note: "run 1 · room 1" }
+  - { name: "Bian", character: "Grey", relation: player, note: "run 1 · room 2" }
+  - { name: "Aleksandra", character: "Jade", relation: player, note: "run 1" }
+  - { name: "Set", character: "Blue", relation: player, note: "run 1 · room 1" }
+  - { name: "Maciej B.", character: "Blue", relation: player, note: "run 1 · room 2" }
+  - { name: "Michał L.", character: "Stripe", relation: player, note: "run 1 · room 1" }
+  - { name: "Artur", character: "Stripe", relation: player, note: "run 1 · room 2" }
+  # Run 2
+  - { name: "Bartłomiej", character: "Gold", relation: player, note: "run 2 · room 1" }
+  - { name: "Poręcki", character: "Gold", relation: player, note: "run 2 · room 2" }
+  - { name: "Maja", character: "Silver", relation: player, note: "run 2 · room 1" }
+  - { name: "Ania", character: "Silver", relation: player, note: "run 2 · room 2" }
+  - { name: "Antonina", character: "Grey", relation: player, note: "run 2 · room 1" }
+  - { name: "Martyna Z.", character: "Grey", relation: player, note: "run 2 · room 2" }
+  - { name: "Eni", character: "Jade", relation: player, note: "run 2" }
+  - { name: "Shonsu", character: "Blue", relation: player, note: "run 2 · room 1" }
+  - { name: "Merti", character: "Blue", relation: player, note: "run 2 · room 2" }
+  - { name: "Maciej", character: "Stripe", relation: player, note: "run 2 · room 1" }
+  - { name: "Andrzej", character: "Stripe", relation: player, note: "run 2 · room 2" }
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - file: photos/01.png
+    caption: "The organizer in the silver mask, envelopes in hand, watching consequences unfold."
+    credit: "Maciej Margielski"
+    focus: "50% 30%"                   # keep the mask in frame when cropped to portrait
+    cover: true
+

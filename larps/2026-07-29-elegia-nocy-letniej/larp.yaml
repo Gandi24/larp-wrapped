@@ -1,0 +1,48 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Elegia Nocy Letniej"
+start_date: 2026-07-29
+organizer: "Ada & Karolina K."
+event: "Fornost"
+location:
+  city: "Czatachowa"
+  country: "Poland"
+travel_km: 0                           # same Fornost trip as Polowanie (counted there)
+genres: [fantasy, drama]
+format: chamber
+player_count: 16
+hours_in_game: 4
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Król Fae"
+  faction: "Fae court"
+  archetype: leader
+  description: "The dying King of the Fae, whose realm was dying with him."
+  fate: died                           # self-sacrifice
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 7
+intensity: 6
+moments:
+  - "The dying Fae King sacrificed himself. His realm lived just a little longer."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 6                       # your character sheet
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Ada", relation: organizer }
+  - { name: "Karolina K.", relation: organizer }
+  - { name: "Kokosanka" }
+  - { name: "Jadzia" }
+  - { name: "Gosia" }
+  - { name: "Mikołaj" }
+  - { name: "Antek" }
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - { file: photos/01.png, caption: "The Fae King.", focus: "50% 30%", cover: true }
+  - { file: photos/02.png, caption: "A crown for a dying realm.", focus: "50% 40%" }
+  - { file: photos/03.png, caption: "Holding court.", focus: "52% 35%" }

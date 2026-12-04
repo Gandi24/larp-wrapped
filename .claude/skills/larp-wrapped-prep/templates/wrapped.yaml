@@ -1,0 +1,38 @@
+# LARP Wrapped — global settings
+# One file at the project root. Every larp lives in larps/<YYYY-MM-DD-slug>/larp.yaml
+
+player:
+  name: "Your Name"          # shown on the intro + share card
+  handle: ""                 # optional, e.g. @nickname
+
+# Which games go into the wrap:
+#   a year (e.g. 2026) -> only larps whose start_date is in that year
+#   "all-time"         -> every larp in larps/
+period: 2026
+
+title: ""                    # optional; defaults to "Your <period> in Larp"
+language: en                 # language for all generated copy on the site
+
+privacy:
+  # How co-players appear on the published site:
+  #   full        -> names as written in larp.yaml
+  #   first-names -> only the first word of each name
+  #   hidden      -> no co-player names at all (counts only)
+  attendees: first-names
+  photos: true               # false = no photos on the site
+
+output: site                 # folder the static site is generated into
+
+# Optional: pin a highlight to a larp folder name (breaks ties / overrides the computed pick)
+# highlights:
+#   most_intense: 2026-03-28-the-salt-crown
+#   favorite: 2026-03-28-the-salt-crown
+
+# Optional: festival lengths in days (ranks the festivals slide)
+# events:
+#   Fornost: { days: 9 }
+
+# Optional: share looks offered in the share panel (4 Magazine, 5 Mixtape, 6 Album; 1 Poster, 2 Signal, 3 Deck)
+# share:
+#   designs: [4, 5, 6]
+

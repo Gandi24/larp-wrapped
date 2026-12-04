@@ -1,0 +1,42 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Pstryk · Krak-ON"
+start_date: 2026-11-21
+organizer: "Gandi & Eldarion"
+event: "Krak-ON"
+location:
+  city: "Kraków"
+  country: "Poland"
+travel_km: 0                           # home city
+genres: [drama, parallel-universes, mystery]
+format: chamber
+player_count: 12
+hours_in_game: 5
+pitch: "A game about consequences, not decisions. A New Year's coin flip — and you wake up a year later."
+
+# ── You ──────────────────────────────────────────────────────
+role: organizer
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8.5
+intensity: 8
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  runs: 1
+  coins_flipped: 12
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Eldarion", relation: co-organizer }
+  - { name: "Alena", relation: player }
+  - { name: "Anna L.", relation: player }
+  - { name: "Małgorzata P.", relation: player }
+  - { name: "Marta U.", relation: player }
+  - { name: "Zuzanna B.", relation: player }
+  - { name: "Mec", relation: player }
+  - { name: "Łukasz", relation: player }
+  - { name: "Marcin", relation: player }
+  - { name: "Marcin Z.", relation: player }
+  - { name: "Piotr N.", relation: player }
+  - { name: "Tomasz", relation: player }
+

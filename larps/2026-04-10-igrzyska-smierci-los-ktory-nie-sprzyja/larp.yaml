@@ -1,0 +1,117 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Igrzyska Śmierci: Los, który nie sprzyja"
+start_date: 2026-04-10
+end_date: 2026-04-12
+organizer: "Anna K., Kinga, Anna N., Natalia, Borys, Maciej K. & Hubert"
+location:
+  venue: "Pałac Bielawa"
+  city: "Bielawa"
+  country: "Poland"
+travel_km: 580                         # Kraków ↔ Bielawa round trip (estimate)
+genres: [dystopia, drama]
+format: weekend
+player_count: 45                       # 10 Capitol + 11 mentors + 24 tributes
+hours_in_game: 17                      # Fri 15–23 + Sat 10–19
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Kselavus Koraptus"
+  faction: "Capitol"
+  archetype: trickster
+  description: "A Capitol TV star who took part in the fashion wars and backed a friend's run for president."
+  fate: survived
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8
+intensity: 7
+moments:
+  - "Capitol bingo at tribute rehearsals. BINGO hit on \"tribute screams about dying relatives\"."
+  - "President Snow's interrogations. Intense."
+  - "Fashion wars and the big show: a TV star in the middle of it."
+  - "Ran Miraculios Sun's presidential campaign. Lost the election."
+  - "Serelith Sable: the only one who truly understood Kselavus."
+funniest: "Capitol bingo, won on a tribute's dramatic scream about dying relatives."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 36                       # your character sheet
+  outfits: 4                           # "4–5" — counted conservatively
+
+# ── Soundtrack ───────────────────────────────────────────────
+soundtrack:
+  - title: "The Hunger Games (score)"
+    artist: "James Newton Howard"
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Anna K.", relation: organizer, note: "organizer + NPC" }
+  - { name: "Kinga", relation: organizer, note: "organizer + NPC" }
+  - { name: "Anna N.", relation: organizer, note: "organizer + NPC" }
+  - { name: "Natalia", relation: organizer, note: "organizer + NPC" }
+  - { name: "Borys", relation: organizer, note: "organizer + NPC" }
+  - { name: "Maciej K.", relation: organizer, note: "organizer + NPC" }
+  - { name: "Hubert", relation: organizer, note: "organizer + NPC" }
+  - { name: "Maja", relation: other, note: "NPC" }
+  - { name: "Poręcki", relation: other, note: "NPC" }
+  - { name: "Konrad", relation: other, note: "NPC" }
+  - { name: "Bartosz", relation: other, note: "NPC" }
+  # Players
+  - { name: "Hania", character: "Miraculios Sun", relation: friend, note: "Capitol — the friend Kselavus helped run for president" }
+  - { name: "Filip Kl.", character: "Taranis Dray", note: "Capitol" }
+  - { name: "Sylwia", character: "Voltira Lux", note: "Capitol" }
+  - { name: "Odalla", character: "Vidara Kaelson", note: "Capitol" }
+  - { name: "Shady Waly", character: "Kumo Daisan", relation: ally, note: "Capitol — merchant, a bit sketchy" }
+  - { name: "Alex", character: "Seraphine Creda", note: "Capitol" }
+  - { name: "Aleksandra G.", character: "Velika Loom", relation: rival, note: "Capitol — star fashion designer — fashion wars" }
+  - { name: "Mateusz K.", character: "Rhiannon Vell", note: "Capitol" }
+  - { name: "Natan", character: "Celestie Mortan", note: "Capitol" }
+  - { name: "Ania Ch.", character: "Serelith Sable", relation: lover, note: "Mentor 1 — the one who understood him" }
+  - { name: "Filip Ko.", character: "Cassian Indigo", note: "Mentor 2" }
+  - { name: "Karol P.", character: "Quartz Haley", note: "Mentor 3" }
+  - { name: "Kuba R.", character: "Zarek Holt", note: "Mentor 4" }
+  - { name: "Zuza", character: "Astrid Cowen", note: "Mentor 5" }
+  - { name: "Anna F.", character: "Centaurea Velo", note: "Mentor 6" }
+  - { name: "Eni", character: "Selene Blackwood", note: "Mentor 7" }
+  - { name: "Kari", character: "Macy Braylock", relation: rival, note: "Mentor 8 — star fashion designer — fashion wars" }
+  - { name: "Aleksandra C.", character: "Sandy Cereale", note: "Mentor 9" }
+  - { name: "Rynn", character: "Thalia Merdeen", note: "Mentor 10" }
+  - { name: "Spears", character: "Bran Vyel", note: "Mentor 11" }
+  - { name: "Pia", character: "Goldina Sable", note: "District 1" }
+  - { name: "Adrian", character: "Sapphire Veritax", note: "District 1" }
+  - { name: "Famos", character: "Adam McIntyter", note: "District 2" }
+  - { name: "Antonina", character: "Cadence Creed", note: "District 2" }
+  - { name: "Mad", character: "Elian Straithe", note: "District 3" }
+  - { name: "Gabriela", character: "Magdalene Castellan", note: "District 3" }
+  - { name: "Martin", character: "Celestin Virelli", note: "District 4" }
+  - { name: "Ilona", character: "Amanda Thorne", note: "District 4" }
+  - { name: "Kacper", character: "Willem Cowen", note: "District 5" }
+  - { name: "Hanna", character: "Amara Ashmark", note: "District 5" }
+  - { name: "Kuba", character: "Hewkii Hatchett", note: "District 6" }
+  - { name: "Magdalena", character: "Thessa Westwood", note: "District 6" }
+  - { name: "Karol H.", character: "William Larch", note: "District 7" }
+  - { name: "Karolina", character: "Clara Castel", note: "District 7" }
+  - { name: "Grzegorz", character: "Cassian Reeve", note: "District 8" }
+  - { name: "Ania D.", character: "Secodia Solea", note: "District 8" }
+  - { name: "Darcy", character: "Carassius Cuvieri", note: "District 9" }
+  - { name: "Noela", character: "Nyx Morren", note: "District 9" }
+  - { name: "Mateusz M.", character: "Victor Polegrin", note: "District 10" }
+  - { name: "Klaudia", character: "Iry Skyhorn", note: "District 10" }
+  - { name: "Johny", character: "Yorick Wallace", note: "District 11" }
+  - { name: "Gosia J.", character: "Cinder Lovesong-Wallace", note: "District 11" }
+  - { name: "Maciej A.", character: "Bram Bracken", note: "District 12" }
+  - { name: "Anna Nah.", character: "Shar'Kaya Grimm", note: "District 12" }
+
+# ── Photos (17 more in photos/unused/, not published) ────────
+photos:
+  - { file: photos/01.png, caption: "Kselavus on the runway.", credit: "Maciej Margielski", focus: "45% 35%", cover: true }
+  - { file: photos/02.png, caption: "Fashion wars: Vain Luxury, Vicious Labels, Velvet Lies.", credit: "Maciej Margielski", focus: "50% 40%" }
+  - { file: photos/03.png, caption: "Rivals, back to back.", credit: "Maciej Margielski", focus: "50% 35%" }
+  - { file: photos/04.png, caption: "The weekend's wardrobe." , focus: "55% 50%" }
+  - { file: photos/05.png, caption: "Pearls and champagne.", credit: "Maciej Margielski", focus: "50% 40%" }
+  - { file: photos/06.png, caption: "Capitol manicure.", credit: "Maciej Margielski", focus: "40% 40%" }
+  - { file: photos/07.png, caption: "On the mic.", credit: "Maciej Margielski", focus: "65% 50%" }
+  - { file: photos/08.png, caption: "A dance at the ball.", credit: "Maciej Margielski", focus: "55% 45%" }
+  - { file: photos/09.png, caption: "Laughing with the Capitol elite.", credit: "Maciej Margielski", focus: "35% 40%" }
+  - { file: photos/10.png, caption: "Off to the side, plotting.", credit: "Maciej Margielski", focus: "55% 40%" }
+  - { file: photos/11.png, caption: "Tribute training: knives out.", credit: "Maciej Margielski", focus: "70% 40%" }

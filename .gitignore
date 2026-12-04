@@ -1,0 +1,12 @@
+# PRIVATE — real names of people. Never commit or push.
+people.private.yaml
+*.private.yaml
+*.private.*
+
+# photos kept locally but not published
+**/photos/unused/
+
+# OS / editor
+.DS_Store
+.idea/
+__pycache__/

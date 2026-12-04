@@ -1,0 +1,43 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Nienawistna Ósemka"
+start_date: 2026-11-22
+organizer: "Flapjack"
+event: "Krak-ON"
+location:
+  city: "Kraków"
+  country: "Poland"
+travel_km: 0                           # home city
+genres: [fantasy, thriller]
+format: chamber
+player_count: 8
+hours_in_game: 4
+pitch: "The Witcher, cast Tarantino-style."
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Gryzgot Dukat"
+  faction: "Temerian intelligence (undercover merchant)"
+  archetype: spy
+  description: "A merchant who was really a Temerian spy, hunting a hansa that worked with Nilfgaard."
+  fate: survived                       # one of the few
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8
+intensity: 8
+moments:
+  - "Undercover as a merchant, Gryzgot tried to sell everything to everyone."
+  - "Tarantino rules: most of the room died. Gryzgot walked out."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 1                       # your character sheet
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Flapjack", relation: organizer }
+  - { name: "Agnieszka" }
+  - { name: "Jadzia" }
+  - { name: "Kamila" }
+  - { name: "Marta O." }
+  - { name: "Przem" }

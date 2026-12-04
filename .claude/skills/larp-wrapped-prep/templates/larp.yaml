@@ -1,0 +1,83 @@
+# ─────────────────────────────────────────────────────────────
+#  larp.yaml — one per game, in larps/<YYYY-MM-DD-slug>/
+#  Only `title` and `start_date` are required. Everything else is
+#  optional, but every field you fill in can become a Wrapped slide.
+#  Delete fields you don't care about rather than leaving junk in them.
+# ─────────────────────────────────────────────────────────────
+
+# ── The game ─────────────────────────────────────────────────
+title: "The Salt Crown"                # REQUIRED
+start_date: 2026-05-15                 # REQUIRED, YYYY-MM-DD
+end_date: 2026-05-17                   # last day; omit for one-day games
+organizer: "Tidewater Collective"
+website: ""
+location:
+  venue: "Old Fort Ravelin"
+  city: "Gdańsk"
+  country: "Poland"
+travel_km: 640                         # your ROUND trip
+genres: [fantasy, political, nautical] # free tags; lowercase, reuse the same words across games
+format: weekend                        # one-shot | weekend | blockbuster | chamber | campaign | online | other
+campaign: ""                           # series name if this is one event of an ongoing campaign
+player_count: 85                       # roughly how many players
+hours_in_game: 34                      # hours actually in character (not counting sleep / off-game)
+cost:
+  amount: 180
+  currency: EUR
+
+# ── You ──────────────────────────────────────────────────────
+role: player                           # player | organizer | npc | crew  (organizer who also played a part: organizer)
+character:
+  name: "Admiral Vesna Korr"
+  faction: "House of Tides"
+  archetype: leader                    # leader | warrior | healer | scholar | spy | villain | trickster
+                                       # | mystic | merchant | outcast | romantic | comic-relief | other
+  description: "A disgraced admiral trying to buy back her fleet with secrets she shouldn't have."
+  fate: survived                       # survived | died | ascended | exiled | imprisoned | transformed | unknown | other
+  quote: "The sea doesn't forgive. Neither do I."
+  costume: [naval coat, tricorne, brass spyglass, salt-stained boots]
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 9                              # 1-10, how much you loved it
+intensity: 8                           # 1-10, emotional intensity / bleed
+moments:                               # 1-5 short lines; best material for the slides
+  - "Mutiny at midnight — my own first mate."
+  - "Traded a forged map for the crown and nobody noticed for six hours."
+funniest: "Fell into the moat during the duel. Won anyway."
+lesson: "Never trust a cartographer."
+
+# ── Fun numbers (any key you like, numbers only) ─────────────
+# These get summed across all games. Reuse the same keys between larps.
+stats:
+  hours_slept: 9
+  battles: 3
+  letters_written: 7
+  times_cried: 1
+  betrayals: 2
+
+# ── Soundtrack (songs that ARE this game for you) ────────────
+soundtrack:
+  - title: "Wellerman"
+    artist: "Nathan Evans"
+
+# ── People ───────────────────────────────────────────────────
+# Shown according to privacy.attendees in wrapped.yaml.
+# Use the SAME spelling of a person's name across all larps so they're counted together.
+attendees:
+  - name: "Ania K."
+    character: "First Mate Dorran"
+    relation: rival                    # organizer (they ran it) | co-organizer | player (you ran, they played) | ally | rival | lover | family | faction | enemy | friend | other
+    note: "Led the mutiny. Still friends."
+  - name: "Tomek"
+    character: "The Cartographer"
+    relation: enemy
+
+# ── Photos (files live in ./photos/) ─────────────────────────
+photos:
+  - file: photos/01.jpg
+    caption: "On the bridge before the storm"
+    credit: ""                         # photographer, shown small on the slide (keep watermarked credits!)
+    focus: "50% 40%"                   # optional CSS object-position: what to keep in frame when cropped
+    cover: true                        # one per game: used as the hero image
+  - file: photos/02.jpg
+    caption: "Moat incident, aftermath"

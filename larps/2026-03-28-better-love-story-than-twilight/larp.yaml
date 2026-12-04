@@ -1,0 +1,69 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Better Love Story Than Twilight"
+start_date: 2026-03-28
+organizer: "Plusz"
+event: "Carbon"                        # larp festival the game ran at
+location:
+  city: "Katowice"
+  country: "Poland"
+travel_km: 160                         # Kraków ↔ Katowice round trip (estimate)
+genres: [romance, drama]
+format: chamber
+player_count: 12
+hours_in_game: 6
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Sage"
+  faction: "Nosferatu"
+  archetype: romantic
+  description: "A Nosferatu vampire in love with a human, Riley, while elder vampires put their love to the test."
+  fate: survived
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 8                              # "mostly thanks to the players"
+intensity: 9
+moments:
+  - "The elders tricked Sage into unleashing the beast to prove he'd kill his love. He didn't."
+  - "Intense, but safe: players I trusted kept lifting each other up."
+  - "Sage and Riley survived the elders' trials and grew old together."
+
+# ── Fun numbers ──────────────────────────────────────────────
+stats:
+  sheet_pages: 2                       # your character sheet
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Plusz", relation: organizer }
+  - { name: "Emilka", character: "Riley Wellington", relation: lover, note: "Sage's human love" }
+  - { name: "Gosia", character: "Enigma", relation: rival, note: "elder vampire testing their love" }
+  - { name: "Kasia", character: "Ula Ivanson", relation: rival, note: "elder vampire testing their love" }
+  - { name: "Marta", character: "Storyteller", relation: other }
+  - { name: "Marcin", character: "Tom Williams" }
+  - { name: "Zofia", character: "Judy Andersen" }
+  - { name: "Kajetan", character: "Wit" }
+  - { name: "Martyna N.", character: "Anna Smith" }
+  - { name: "Dominik", character: "Emerald" }
+  - { name: "Lidka", character: "Ewa" }
+  - { name: "Przem", character: "Adam Smith" }
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - file: photos/01.png
+    caption: "Sage and Riley."
+    credit: "Dariusz Majchrowicz"
+    focus: "55% 40%"
+    cover: true
+  - file: photos/02.png
+    caption: "Sage, unmasked."
+    credit: "Dariusz Majchrowicz"
+    focus: "50% 35%"
+  - file: photos/03.png
+    caption: "Lamplight and a cracked mask."
+    credit: "Dariusz Majchrowicz"
+    focus: "60% 40%"
+  - file: photos/04.png
+    caption: "Night talks in green light."
+    credit: "Dariusz Majchrowicz"
+    focus: "55% 40%"
