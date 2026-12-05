@@ -37,8 +37,8 @@ soundtrack:
 # ── People (nicknames only — real names live in people.private.yaml) ──
 # Room 1 / Room 2 = the two parallel universes.
 attendees:
-  - { name: "Eldarion", relation: co-organizer }
-  - { name: "Ponczo", relation: co-organizer }
+  - { name: "Eldarion", relation: co-organizer, note: "both runs" }
+  - { name: "Ponczo", relation: co-organizer, note: "both runs" }
   # Run 1
   - { name: "Michał S.", character: "Gold", relation: player, note: "run 1 · room 1" }
   - { name: "Shady Waly", character: "Gold", relation: player, note: "run 1 · room 2" }

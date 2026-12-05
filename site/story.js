@@ -152,7 +152,7 @@ window.WRAPPED_STORY = {
       headline: "graczy na larpach, na których byłeś",
       sub: "Licząc z powtórkami. Najtłoczniej było na Bunkrze 101: {game:highlights.biggest|player_count} osób pod ziemią." },
 
-    { type: "ranking", cw: "sodium", style: "tiles", tileCw: ["ultra", "ice", "magenta", "violet", "ice"], items: "top.co_players", limit: 5,
+    { type: "ranking", cw: "sodium", style: "tiles", tileCw: ["ultra", "ice", "magenta", "violet", "ice"], excludeNames: ["Antonina"], items: "top.co_players", limit: 5,
       value: "games", valueLabel: ["gra", "gry", "gier"],
       headline: "Twoja ekipa roku",
       sub: "Spośród osób, które zapisałeś, ci wracali najczęściej. {top.co_players.0.name}: w ekipie każdej Twojej gry." },
@@ -181,14 +181,15 @@ window.WRAPPED_STORY = {
         { slug: "2026-11-20-goodnight-miami", text: "Dramatyczny telefon Luny do studia nagraniowego" }
       ] },
 
-    { type: "stats", cw: "magenta", style: "tiles", tileCw: ["ultra", "sodium", "ice", "violet", "ice", "sodium"], from: "custom_stats", labelKind: "stats",
+    { type: "stats", cw: "magenta", style: "tiles", tileCw: ["ultra", "sodium", "ice", "violet", "ice", "sodium", "ultra"], from: "custom_stats", labelKind: "stats",
+      items: [{ value: "top.photographers.0.games", label: ["larp w obiektywie Macieja Margielskiego", "larpy w obiektywie Macieja Margielskiego", "larpów w obiektywie Macieja Margielskiego"] }],
       headline: "Liczby, których nikt nie liczył" },
 
     { type: "intro", cw: "sodium", photo: "2026-03-01-czy-aniolowie-pija-whisky",
       kicker: "Wniosek z debriefu",
       headline: "Granie na przegraną to świetna zabawa" },
 
-    { type: "summary", cw: "ultra", posterCw: "magenta", photo: "2026-04-10-igrzyska-smierci-los-ktory-nie-sprzyja",
+    { type: "summary", cw: "ultra", posterCw: "magenta", excludeNames: ["Antonina"], photo: "2026-04-10-igrzyska-smierci-los-ktory-nie-sprzyja",
       shareVariants: { 7: { base: 4, photo: "2026-04-10-igrzyska-smierci-los-ktory-nie-sprzyja" } },
       exclude: ["2026-11-21-pstryk-krak-on"],
       headline: "{player.name} w {period}" }

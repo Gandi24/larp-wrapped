@@ -41,3 +41,7 @@ attendees:
   - { name: "Kamila" }
   - { name: "Marta O." }
   - { name: "Przem" }
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - { file: photos/01.png, caption: "A deal by candlelight.", credit: "Maciej Margielski", focus: "50% 35%", cover: true }

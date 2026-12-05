@@ -184,7 +184,8 @@
     const hero = (variant && variant.photo && games[slugOf(variant.photo)])
       || (!mode && s.photo && games[slugOf(s.photo)]) || fav;   // summary.photo: on-page poster only   // photo only — facts stay true
     const topGames = (get("highlights.ranking") || []).filter((sl) => !skip.has(sl)).slice(0, 5).map((sl) => games[sl]).filter(Boolean);
-    const crew = (get("top.co_players") || []).slice(0, 5).map((c) => c.name);
+    const crewDrop = new Set(s.excludeNames || []);
+    const crew = (get("top.co_players") || []).filter((c) => !crewDrop.has(c.name)).slice(0, 5).map((c) => c.name);
     const genre = get("top.genres.0.name");
     const list = (items) => `<ol>${items.map((t, i) => `<li><span class="pn">${i + 1}</span><span class="pt">${esc(t)}</span></li>`).join("")}</ol>`;
     const col = (title, items) => items.length ? `<div class="pcol"><h3>${esc(title)}</h3>${list(items)}</div>` : "";
@@ -357,7 +358,8 @@
     stats(s) {
       let items = s.items;
       if (s.from) {
-        items = (get(s.from) || []).map((x) => ({ n: x.total, forms: (LABELS[s.labelKind] || {})[x.key] || x.key.replace(/_/g, " ") }));
+        items = (get(s.from) || []).map((x) => ({ n: x.total, forms: (LABELS[s.labelKind] || {})[x.key] || x.key.replace(/_/g, " ") }))
+          .concat((s.items || []).map((x) => ({ n: num(x.value), forms: x.label })));   // extra rows after the counted stats
       } else {
         items = (items || []).map((x) => ({ n: num(x.value), forms: x.label }));
       }
@@ -378,7 +380,8 @@
     },
 
     ranking(s) {
-      const items = (get(s.items) || []).slice(0, s.limit || 5);
+      const drop = new Set(s.excludeNames || []);           // e.g. break a tie by leaving someone out
+      const items = (get(s.items) || []).filter((it) => !drop.has(it.name)).slice(0, s.limit || 5);
       if (!items.length) return null;
       const field = s.value || "count";
       const names = items.map((it) => label(s.labelKind, it.name));

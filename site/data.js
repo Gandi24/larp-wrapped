@@ -1,5 +1,5 @@
 window.WRAPPED_DATA = {
-  "generated_at": "2026-12-04T22:26:36",
+  "generated_at": "2026-12-05T00:57:28",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -145,6 +145,18 @@ window.WRAPPED_DATA = {
         "days": 3
       }
     ],
+    "photographers": [
+      {
+        "name": "Maciej Margielski",
+        "games": 5,
+        "photos": 20
+      },
+      {
+        "name": "Dariusz Majchrowicz",
+        "games": 3,
+        "photos": 17
+      }
+    ],
     "cities": [
       {
         "name": "Czatachowa",
@@ -178,21 +190,33 @@ window.WRAPPED_DATA = {
     "co_players": [
       {
         "name": "Eldarion",
-        "games": 4,
+        "games": 5,
         "titles": [
           "Pstryk",
           "4th of July",
+          "Miasto, którego nie było – Akt I: Za Garść Mithrilu",
           "Goodnight Miami",
           "Pstryk · Krak-ON"
         ]
       },
       {
         "name": "Poręcki",
-        "games": 3,
+        "games": 5,
         "titles": [
           "Pstryk",
           "Czy Aniołowie Piją Whisky",
-          "Igrzyska Śmierci: Los, który nie sprzyja"
+          "Igrzyska Śmierci: Los, który nie sprzyja",
+          "Polowanie na Gregor'a Clegane'a",
+          "Miasto, którego nie było – Akt I: Za Garść Mithrilu"
+        ]
+      },
+      {
+        "name": "Ponczo",
+        "games": 3,
+        "titles": [
+          "Pstryk",
+          "Igrzyska Śmierci: Los, który nie sprzyja",
+          "Miasto, którego nie było – Akt I: Za Garść Mithrilu"
         ]
       },
       {
@@ -252,14 +276,6 @@ window.WRAPPED_DATA = {
         "titles": [
           "Pstryk",
           "Better Love Story Than Twilight"
-        ]
-      },
-      {
-        "name": "Artur",
-        "games": 2,
-        "titles": [
-          "Pstryk",
-          "Czy Aniołowie Piją Whisky"
         ]
       }
     ],
@@ -483,13 +499,13 @@ window.WRAPPED_DATA = {
           "name": "Eldarion",
           "character": null,
           "relation": "co-organizer",
-          "note": null
+          "note": "both runs"
         },
         {
           "name": "Ponczo",
           "character": null,
           "relation": "co-organizer",
-          "note": null
+          "note": "both runs"
         },
         {
           "name": "Michał S.",
@@ -1055,6 +1071,12 @@ window.WRAPPED_DATA = {
           "note": "NPC"
         },
         {
+          "name": "Ponczo",
+          "character": null,
+          "relation": null,
+          "note": null
+        },
+        {
           "name": "Hania",
           "character": "Miraculios Sun",
           "relation": "friend",
@@ -1319,7 +1341,7 @@ window.WRAPPED_DATA = {
           "note": "District 12"
         }
       ],
-      "attendee_count": 55,
+      "attendee_count": 56,
       "photos": [
         {
           "src": "media/2026-04-10-igrzyska-smierci-los-ktory-nie-sprzyja/01.jpg",
@@ -1644,6 +1666,12 @@ window.WRAPPED_DATA = {
           "note": null
         },
         {
+          "name": "Poręcki",
+          "character": null,
+          "relation": null,
+          "note": null
+        },
+        {
           "name": "Famos",
           "character": null,
           "relation": null,
@@ -1674,7 +1702,7 @@ window.WRAPPED_DATA = {
           "note": "fellow hunter"
         }
       ],
-      "attendee_count": 6,
+      "attendee_count": 7,
       "photos": [
         {
           "src": "media/2026-07-27-polowanie-na-gregora-clegane/01.jpg",
@@ -1896,9 +1924,27 @@ window.WRAPPED_DATA = {
           "character": null,
           "relation": "organizer",
           "note": "coordinator"
+        },
+        {
+          "name": "Ponczo",
+          "character": null,
+          "relation": null,
+          "note": null
+        },
+        {
+          "name": "Eldarion",
+          "character": null,
+          "relation": null,
+          "note": null
+        },
+        {
+          "name": "Poręcki",
+          "character": null,
+          "relation": null,
+          "note": null
         }
       ],
-      "attendee_count": 1,
+      "attendee_count": 4,
       "photos": [
         {
           "src": "media/2026-07-30-miasto-ktorego-nie-bylo-akt-i/01.jpg",
@@ -2398,7 +2444,15 @@ window.WRAPPED_DATA = {
         }
       ],
       "attendee_count": 6,
-      "photos": []
+      "photos": [
+        {
+          "src": "media/2026-11-22-nienawistna-osemka/01.jpg",
+          "caption": "A deal by candlelight.",
+          "credit": "Maciej Margielski",
+          "focus": "50% 35%",
+          "cover": true
+        }
+      ]
     }
   ]
 };

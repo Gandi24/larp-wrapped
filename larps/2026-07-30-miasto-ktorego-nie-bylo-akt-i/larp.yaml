@@ -37,6 +37,9 @@ stats:
 # ── People (nicknames only — real names live in people.private.yaml) ──
 attendees:
   - { name: "Famos", relation: organizer, note: "coordinator" }
+  - { name: "Ponczo" }
+  - { name: "Eldarion" }
+  - { name: "Poręcki" }
 
 # ── Photos ───────────────────────────────────────────────────
 photos:

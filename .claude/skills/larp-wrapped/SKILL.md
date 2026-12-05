@@ -169,6 +169,7 @@ headless Chrome from `index.html?render=og|story`. Set `site_url` in wrapped.yam
 link previews need an absolute image URL. Don't redesign the theme unless asked. Slide options beyond the basics:
 - `game`: `facts: ["rating","hours","players","km"]` (default without km).
 - `stats`: `style: "tiles"` (+ optional `tileCw: [...]`) puts each figure on its own tilted colour tile.
+- `ranking` / `summary`: `excludeNames: [nick]` leaves people out (e.g. to break a tie the user decides).
 - `ranking`: `style: "tiles"` (+ `tileCw`) like stats tiles, or `style: "podium"` (#1 as a hero tile, the rest in a 2-column grid); `value2` + `value2Label` shows a second figure under the score (e.g. festival `days`).
 - `game-ranking`: `exclude: [slug]` (e.g. fold a second run of the same game into the first).
 - `cards`: deck auto-deals (3.8 s/card); swipe or the ‹ › buttons flip manually. Fate badge (przeżył/zginął) is off by default; `fate: true` shows it.

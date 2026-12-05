@@ -306,6 +306,16 @@ def aggregate(cfg: dict, larps: list[dict], out_dir: Path, copy_media: bool) -> 
             co_players.append({"name": display_name(name, att_mode), "games": c,
                                "titles": people_larps[name]})
 
+    # photographers: how many larps / published photos each one shot
+    ph = {}
+    for g in games:
+        for p in g["photos"]:
+            if p.get("credit"):
+                e = ph.setdefault(p["credit"], {"name": p["credit"], "games": set(), "photos": 0})
+                e["games"].add(g["slug"]); e["photos"] += 1
+    photographers = sorted(({"name": e["name"], "games": len(e["games"]), "photos": e["photos"]} for e in ph.values()),
+                           key=lambda e: (-e["games"], -e["photos"]))
+
     ev_cfg = cfg.get("events") or {}
     events_out = [{"name": k, "count": v, "days": (ev_cfg.get(k) or {}).get("days")} for k, v in events.items()]
     events_out.sort(key=lambda e: (-(e["days"] or 0), -e["count"]))
@@ -335,7 +345,7 @@ def aggregate(cfg: dict, larps: list[dict], out_dir: Path, copy_media: bool) -> 
         },
         "top": {
             "genres": top(genres), "formats": top(formats), "archetypes": top(archetypes),
-            "fates": top(fates, 10), "countries": top(countries, 10), "events": events_out, "cities": top(cities, 10),
+            "fates": top(fates, 10), "countries": top(countries, 10), "events": events_out, "photographers": photographers, "cities": top(cities, 10),
             "co_players": co_players, "relations": top(relations, 10),
             "soundtrack_artists": top(artists), "soundtrack_songs": top(songs),
             "months": top(months, 12), "weekdays": top(weekdays, 7),

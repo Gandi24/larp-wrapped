@@ -34,6 +34,7 @@ stats:
 # ── People (nicknames only — real names live in people.private.yaml) ──
 attendees:
   - { name: "Michał B.", relation: organizer }
+  - { name: "Poręcki" }
   - { name: "Famos", note: "fellow hunter" }
   - { name: "Małgosia", note: "fellow hunter" }
   - { name: "Wero", note: "fellow hunter" }
