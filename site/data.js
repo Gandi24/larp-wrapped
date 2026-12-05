@@ -1,5 +1,5 @@
 window.WRAPPED_DATA = {
-  "generated_at": "2026-12-05T00:57:28",
+  "generated_at": "2026-12-05T01:15:41",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -2449,7 +2449,7 @@ window.WRAPPED_DATA = {
           "src": "media/2026-11-22-nienawistna-osemka/01.jpg",
           "caption": "A deal by candlelight.",
           "credit": "Maciej Margielski",
-          "focus": "50% 35%",
+          "focus": "20% 4%",
           "cover": true
         }
       ]
