@@ -1,5 +1,5 @@
 window.WRAPPED_DATA = {
-  "generated_at": "2026-12-05T01:22:38",
+  "generated_at": "2026-12-05T10:14:29",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -190,8 +190,9 @@ window.WRAPPED_DATA = {
     "co_players": [
       {
         "name": "Eldarion",
-        "games": 5,
+        "games": 6,
         "titles": [
+          "Pstryk",
           "Pstryk",
           "4th of July",
           "Miasto, którego nie było – Akt I: Za Garść Mithrilu",
@@ -212,8 +213,9 @@ window.WRAPPED_DATA = {
       },
       {
         "name": "Ponczo",
-        "games": 3,
+        "games": 4,
         "titles": [
+          "Pstryk",
           "Pstryk",
           "Igrzyska Śmierci: Los, który nie sprzyja",
           "Miasto, którego nie było – Akt I: Za Garść Mithrilu"

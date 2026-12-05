@@ -252,8 +252,9 @@ def aggregate(cfg: dict, larps: list[dict], out_dir: Path, copy_media: bool) -> 
         for a in l.get("attendees") or []:
             if not isinstance(a, dict) or not a.get("name"):
                 continue
-            people[a["name"]] += 1
-            people_larps[a["name"]].append(l["title"])
+            n_runs = a.get("runs") if isinstance(a.get("runs"), int) and a.get("runs") > 0 else 1   # multi-run games count per run
+            people[a["name"]] += n_runs
+            people_larps[a["name"]].extend([l["title"]] * n_runs)
             if a.get("relation"):
                 relations[a["relation"]] += 1
             dn = display_name(a["name"], att_mode)

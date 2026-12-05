@@ -68,6 +68,7 @@ attendees:
     character: "First Mate Dorran"
     relation: rival                    # organizer (they ran it) | co-organizer | player (you ran, they played) | ally | rival | lover | family | faction | enemy | friend | other
     note: "Led the mutiny. Still friends."
+    # runs: 2                          # for multi-run games: how many runs this person was on (counts per run)
   - name: "Tomek"
     character: "The Cartographer"
     relation: enemy
