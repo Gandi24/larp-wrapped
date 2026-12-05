@@ -936,7 +936,7 @@
     window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}`, "_blank", "noopener,width=640,height=600");
   }
   async function copyLink() {
-    const u = shareUrl();
+    const u = siteUrl().replace(/index\.html$/, "");   // plain main address; FB/WhatsApp keep per-design links
     if (!u) { say(UI.shareNeedsUrl); return; }
     try { await navigator.clipboard.writeText(u); say(UI.shareCopied); return; } catch (e) { /* fall back */ }
     const t = document.createElement("textarea");
