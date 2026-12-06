@@ -523,7 +523,8 @@
           `<div class="tc-stat"><span class="meter" role="img" aria-label="${esc(fmt(inten))}/10">${
             Array.from({ length: 10 }, (_, k) => `<i class="${k < Math.round(inten) ? "on" : ""}"></i>`).join("")
           }</span><span class="tc-l">${esc(UI.cardIntensity)} ${esc(fmt(inten))}</span></div>`;
-        const rating = g.rating == null ? "" :
+        const rating = g.rating == null || s.rating === false ? "" :   // rating: false hides the score
+         
           `<div class="tc-stat"><b>${esc(fmt(g.rating))}</b><span class="tc-l">${esc(UI.cardRating)}</span></div>`;
         const name = c.name.length > 18 ? "long" : "";
         return `<article class="tcard" style="--n:${i}" aria-label="${esc(c.name)}">

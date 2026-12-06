@@ -114,7 +114,7 @@ window.WRAPPED_STORY = {
       headline: "Gatunek roku: {label:top.genres.0.name}",
       sub: "{top.genres.0.count} z {totals.larps} larpów. Emocje ponad wszystko." },
 
-    { type: "cards", cw: "ultra",
+    { type: "cards", cw: "ultra", rating: false,
       headline: "{totals.characters} postaci, jedna twarz",
       sub: "Twoja talia roku: od guru sekty po szpiega w skórze kupca.",
       items: [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:33:08",
+  "generated_at": "2026-12-06T19:01:40",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -148,8 +148,8 @@
     "photographers": [
       {
         "name": "Maciej Margielski",
-        "games": 5,
-        "photos": 20
+        "games": 4,
+        "photos": 19
       },
       {
         "name": "Dariusz Majchrowicz",
@@ -2451,15 +2451,7 @@
         }
       ],
       "attendee_count": 6,
-      "photos": [
-        {
-          "src": "media/2026-11-22-nienawistna-osemka/01.jpg",
-          "caption": "A deal by candlelight.",
-          "credit": "Maciej Margielski",
-          "focus": "20% 0%",
-          "cover": true
-        }
-      ]
+      "photos": []
     }
   ]
 }
