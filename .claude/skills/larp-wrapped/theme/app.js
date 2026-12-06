@@ -329,7 +329,7 @@
     intro(s) {
       const g = games[slugOf(s.photo)];
       return [
-        g ? photo(g, "photo-hero r", { alt: false }) : "",
+        g ? photo(g, "photo-hero r", { alt: false, credit: true }) : "",
         traceSVG(g ? "on-photo" : ""),
         `<div class="spacer"></div>`,
         s.kicker ? r(1, esc(tpl(s.kicker)), "p", "kicker") : "",
@@ -346,7 +346,7 @@
       const len = fmt(Math.round(v)).length;
       const size = len > 5 ? "md" : len > 4 ? "" : "xl";
       return [
-        g ? photo(g, "photo-hero r") : "",
+        g ? photo(g, "photo-hero r", { credit: true }) : "",
         g ? traceSVG("on-photo") : traceSVG("field", 9),
         g ? `<div class="spacer"></div>` : "",
         r(1, count(v), "p", `big ${size}`),
