@@ -1029,3 +1029,7 @@ body.render .backdrop { display: none; }
 /* card footer: no rule; a lone stat (intensity only) sits on the right */
 .tc-stats { border-top: 0; padding-top: 0; }
 .tc-stat:only-child { margin-left: auto; }
+
+/* magazine masthead: Bodoni's display optical size has hairlines too thin to read
+   on screen — pin the small optical size, whose hairlines are much sturdier */
+.mag-mast, .mag-issue { font-optical-sizing: none; font-variation-settings: "opsz" 6; }
