@@ -1025,3 +1025,7 @@ body.render .backdrop { display: none; }
 .tcard .credit { right: 2.4cqw; bottom: 2.4cqw; font-size: max(11px, 3.6cqw); padding: 1.2cqw 2.8cqw; }
 /* hero photos: the wave lines rise over the bottom edge, so the credit sits top-right */
 .photo-hero .credit { top: 1.6cqh; bottom: auto; }
+
+/* card footer: no rule; a lone stat (intensity only) sits on the right */
+.tc-stats { border-top: 0; padding-top: 0; }
+.tc-stat:only-child { margin-left: auto; }
