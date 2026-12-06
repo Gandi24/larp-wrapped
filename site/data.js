@@ -1,5 +1,5 @@
 window.WRAPPED_DATA = {
-  "generated_at": "2026-12-05T10:14:29",
+  "generated_at": "2026-12-06T18:33:08",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -155,6 +155,11 @@ window.WRAPPED_DATA = {
         "name": "Dariusz Majchrowicz",
         "games": 3,
         "photos": 17
+      },
+      {
+        "name": "Pola",
+        "games": 1,
+        "photos": 1
       }
     ],
     "cities": [
@@ -1856,7 +1861,7 @@ window.WRAPPED_DATA = {
         {
           "src": "media/2026-07-29-elegia-nocy-letniej/01.jpg",
           "caption": "The Fae King.",
-          "credit": null,
+          "credit": "Pola",
           "focus": "50% 30%",
           "cover": true
         },

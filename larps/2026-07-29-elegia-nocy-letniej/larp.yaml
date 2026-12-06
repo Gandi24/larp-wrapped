@@ -43,6 +43,6 @@ attendees:
 
 # ── Photos ───────────────────────────────────────────────────
 photos:
-  - { file: photos/01.png, caption: "The Fae King.", focus: "50% 30%", cover: true }
+  - { file: photos/01.png, caption: "The Fae King.", credit: "Pola", focus: "50% 30%", cover: true }
   - { file: photos/02.png, caption: "A crown for a dying realm.", focus: "50% 40%" }
   - { file: photos/03.png, caption: "Holding court.", focus: "52% 35%" }
