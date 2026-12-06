@@ -1014,3 +1014,12 @@ body.render .backdrop { display: none; }
 .rank.tiles.five .name { font-size: 7.4cqw; }
 .rank.tiles.five li:first-child .name { font-size: 9.5cqw; }
 .rank.tiles.five .meta { font-size: max(12px, 3.6cqw); }
+
+/* photographer credit: a readable pill (also on character cards) */
+.credit {
+  font: 650 max(11px, 2.8cqw)/1 var(--text);
+  color: #10123F; background: rgba(255, 255, 255, .9);
+  padding: .7cqh 2cqw; border-radius: 999px;
+  box-shadow: 0 1px 6px rgba(8, 9, 40, .35);
+}
+.tcard .credit { right: 2.4cqw; bottom: 2.4cqw; font-size: max(11px, 3.6cqw); padding: 1.2cqw 2.8cqw; }

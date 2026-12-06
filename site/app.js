@@ -527,7 +527,7 @@
           `<div class="tc-stat"><b>${esc(fmt(g.rating))}</b><span class="tc-l">${esc(UI.cardRating)}</span></div>`;
         const name = c.name.length > 18 ? "long" : "";
         return `<article class="tcard" style="--n:${i}" aria-label="${esc(c.name)}">
-          <div class="tc-photo">${photo(g, "", { alt: false })}${fate ? `<span class="pin">${esc(fate)}</span>` : ""}</div>
+          <div class="tc-photo">${photo(g, "", { alt: false, credit: true })}${fate ? `<span class="pin">${esc(fate)}</span>` : ""}</div>
           <div class="tc-body">
             <p class="tc-top">${arche ? `<span>${esc(arche)}</span>` : "<span></span>"}<span class="tc-no">${i + 1}/${total}</span></p>
             <h3 class="tc-name ${name}">${esc(c.name)}</h3>
