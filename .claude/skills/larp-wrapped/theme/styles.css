@@ -1023,3 +1023,5 @@ body.render .backdrop { display: none; }
   box-shadow: 0 1px 6px rgba(8, 9, 40, .35);
 }
 .tcard .credit { right: 2.4cqw; bottom: 2.4cqw; font-size: max(11px, 3.6cqw); padding: 1.2cqw 2.8cqw; }
+/* hero photos: the wave lines rise over the bottom edge, so the credit sits top-right */
+.photo-hero .credit { top: 1.6cqh; bottom: auto; }
