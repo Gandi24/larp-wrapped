@@ -36,6 +36,7 @@ events:
   Fornost: { days: 9 }
   Krak-ON: { days: 3 }
   Carbon: { days: 3 }
+  MyPoint: { days: 3 }
 
 # Share looks offered in the share panel, in this order (4 Magazyn, 7 Magazyn with the Igrzyska photo, 5 Mixtape, 6 Album)
 share:

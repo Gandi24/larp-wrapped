@@ -1,0 +1,43 @@
+# ── The game ─────────────────────────────────────────────────
+title: "Tajemnica Klanu Brokvar"
+start_date: 2026-05-22
+organizer: "Ania Ch. & Ala"
+event: "MyPoint"                       # larp festival the game ran at
+location:
+  venue: "Centrum Kultury Podgórza"
+  city: "Kraków"
+  country: "Poland"
+travel_km: 0                           # home city
+genres: [fantasy, drama]
+format: one-shot
+player_count: 12
+hours_in_game: 3
+
+# ── You ──────────────────────────────────────────────────────
+role: player
+character:
+  name: "Sverker \"Niezłomny\" Brokvar"
+  faction: "Klan Brokvar"
+  archetype: leader
+  fate: survived
+
+# ── How it felt ──────────────────────────────────────────────
+rating: 6
+intensity: 6
+moments:
+  - "Sacrificed my own child to lift the curse."
+lesson: "A spontaneous larp — and I had fun."
+
+# ── People (nicknames only — real names live in people.private.yaml) ──
+attendees:
+  - { name: "Ania Ch.", relation: organizer, note: "author" }
+  - { name: "Ala", relation: organizer, note: "ran the game, also played" }
+  - { name: "Roni" }
+
+# ── Photos (files live in ./photos/) ─────────────────────────
+photos:
+  - file: photos/01.png
+    caption: "The clan gathered by candlelight, furs and axe at the ready"
+    credit: "Malum Music Photography"
+    focus: "60% 35%"
+    cover: true

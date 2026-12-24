@@ -121,6 +121,7 @@ window.WRAPPED_STORY = {
         { slug: "2026-03-01-czy-aniolowie-pija-whisky", line: "„Wyczuwam negatywną aurę.” Do tego handpan na żywo." },
         { slug: "2026-03-28-better-love-story-than-twilight", line: "Nosferatu zakochany w człowieku. Przeszli próby starszych." },
         { slug: "2026-04-10-igrzyska-smierci-los-ktory-nie-sprzyja", line: "Gwiazda telewizji Kapitolu, uczestnik wojen modowych." },
+        { slug: "2026-05-22-tajemnica-klanu-brokvar", line: "Poświęcił własne dziecko, by zdjąć klątwę." },
         { slug: "2026-07-02-4th-of-july", line: "Druga w nocy, beczka chemikaliów, jezioro. Zwykła zmiana NPC." },
         { slug: "2026-07-27-polowanie-na-gregora-clegane", line: "Medyk drużyny, która poszła na Górę. Nikt nie wrócił." },
         { slug: "2026-07-29-elegia-nocy-letniej", line: "Umierający król kupił swojemu królestwu jeszcze chwilę." },
@@ -131,7 +132,7 @@ window.WRAPPED_STORY = {
 
     { type: "persona", cw: "magenta", chips: "top.archetypes", labelKind: "archetypes",
       headline: "Twoja larpowa persona",
-      sub: "Manipulowałeś jako Toyoda i Guru Fatim. Prowadziłeś innych jako Król Fae i Éadric." },
+      sub: "Manipulowałeś jako Toyoda i Guru Fatim. Prowadziłeś innych jako Król Fae, Éadric i Sverker." },
 
     { type: "big-number", cw: "sodium", value: "totals.deaths", photo: "2026-07-27-polowanie-na-gregora-clegane",
       headline: "razy zginąłeś",

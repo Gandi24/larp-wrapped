@@ -1,5 +1,5 @@
 window.WRAPPED_DATA = {
-  "generated_at": "2026-12-06T19:01:40",
+  "generated_at": "2026-12-23T18:45:33",
   "player": {
     "name": "Gandi",
     "handle": ""
@@ -18,34 +18,34 @@ window.WRAPPED_DATA = {
     6
   ],
   "totals": {
-    "larps": 12,
-    "days": 21,
-    "hours_in_game": 137,
-    "minutes_in_game": 8220,
+    "larps": 13,
+    "days": 22,
+    "hours_in_game": 140,
+    "minutes_in_game": 8400,
     "travel_km": 4170,
-    "characters": 9,
+    "characters": 10,
     "countries": 2,
     "cities": 7,
-    "unique_co_players": 136,
+    "unique_co_players": 138,
     "costume_pieces": 0,
     "deaths": 2,
     "roles": {
       "organizer": 4,
-      "player": 8
+      "player": 9
     },
     "organizer_runs": 5,
     "spent": {},
-    "players_met_total": 448
+    "players_met_total": 460
   },
   "top": {
     "genres": [
       {
         "name": "drama",
-        "count": 9
+        "count": 10
       },
       {
         "name": "fantasy",
-        "count": 4
+        "count": 5
       },
       {
         "name": "parallel-universes",
@@ -70,21 +70,21 @@ window.WRAPPED_DATA = {
         "count": 2
       },
       {
-        "name": "blockbuster",
+        "name": "one-shot",
         "count": 2
       },
       {
-        "name": "one-shot",
-        "count": 1
+        "name": "blockbuster",
+        "count": 2
       }
     ],
     "archetypes": [
       {
-        "name": "trickster",
-        "count": 2
+        "name": "leader",
+        "count": 3
       },
       {
-        "name": "leader",
+        "name": "trickster",
         "count": 2
       },
       {
@@ -103,7 +103,7 @@ window.WRAPPED_DATA = {
     "fates": [
       {
         "name": "survived",
-        "count": 4
+        "count": 5
       },
       {
         "name": "other",
@@ -121,7 +121,7 @@ window.WRAPPED_DATA = {
     "countries": [
       {
         "name": "Poland",
-        "count": 11
+        "count": 12
       },
       {
         "name": "Italy",
@@ -143,6 +143,11 @@ window.WRAPPED_DATA = {
         "name": "Carbon",
         "count": 1,
         "days": 3
+      },
+      {
+        "name": "MyPoint",
+        "count": 1,
+        "days": 3
       }
     ],
     "photographers": [
@@ -157,18 +162,28 @@ window.WRAPPED_DATA = {
         "photos": 17
       },
       {
+        "name": "Malum Music Photography",
+        "games": 1,
+        "photos": 1
+      },
+      {
         "name": "Pola",
+        "games": 1,
+        "photos": 1
+      },
+      {
+        "name": "Klaudia Toruń",
         "games": 1,
         "photos": 1
       }
     ],
     "cities": [
       {
-        "name": "Czatachowa",
-        "count": 3
+        "name": "Kraków",
+        "count": 4
       },
       {
-        "name": "Kraków",
+        "name": "Czatachowa",
         "count": 3
       },
       {
@@ -297,7 +312,7 @@ window.WRAPPED_DATA = {
       },
       {
         "name": "organizer",
-        "count": 14
+        "count": 16
       },
       {
         "name": "rival",
@@ -368,6 +383,10 @@ window.WRAPPED_DATA = {
       {
         "name": "February",
         "count": 1
+      },
+      {
+        "name": "May",
+        "count": 1
       }
     ],
     "weekdays": [
@@ -376,11 +395,11 @@ window.WRAPPED_DATA = {
         "count": 7
       },
       {
-        "name": "Sunday",
-        "count": 5
+        "name": "Friday",
+        "count": 6
       },
       {
-        "name": "Friday",
+        "name": "Sunday",
         "count": 5
       },
       {
@@ -411,6 +430,7 @@ window.WRAPPED_DATA = {
       "2026-07-30-miasto-ktorego-nie-bylo-akt-i",
       "2026-07-02-4th-of-july",
       "2026-07-29-elegia-nocy-letniej",
+      "2026-05-22-tajemnica-klanu-brokvar",
       "2026-07-27-polowanie-na-gregora-clegane"
     ],
     "most_intense": "2026-03-28-better-love-story-than-twilight",
@@ -419,7 +439,7 @@ window.WRAPPED_DATA = {
     "biggest": "2026-08-28-bunker-101",
     "first": "2026-02-28-pstryk",
     "last": "2026-11-22-nienawistna-osemka",
-    "avg_rating": 7.8
+    "avg_rating": 7.7
   },
   "custom_stats": [
     {
@@ -1426,6 +1446,78 @@ window.WRAPPED_DATA = {
           "credit": "Maciej Margielski",
           "focus": "70% 40%",
           "cover": false
+        }
+      ]
+    },
+    {
+      "slug": "2026-05-22-tajemnica-klanu-brokvar",
+      "title": "Tajemnica Klanu Brokvar",
+      "start_date": "2026-05-22",
+      "end_date": "2026-05-22",
+      "days": 1,
+      "organizer": "Ania Ch. & Ala",
+      "website": null,
+      "location": {
+        "venue": "Centrum Kultury Podgórza",
+        "city": "Kraków",
+        "country": "Poland"
+      },
+      "travel_km": 0,
+      "genres": [
+        "fantasy",
+        "drama"
+      ],
+      "format": "one-shot",
+      "event": "MyPoint",
+      "pitch": null,
+      "role": "player",
+      "campaign": null,
+      "player_count": 12,
+      "hours_in_game": 3,
+      "cost": null,
+      "character": {
+        "name": "Sverker \"Niezłomny\" Brokvar",
+        "faction": "Klan Brokvar",
+        "archetype": "leader",
+        "fate": "survived"
+      },
+      "rating": 6,
+      "intensity": 6,
+      "moments": [
+        "Sacrificed my own child to lift the curse."
+      ],
+      "funniest": null,
+      "lesson": "A spontaneous larp — and I had fun.",
+      "stats": {},
+      "soundtrack": [],
+      "attendees": [
+        {
+          "name": "Ania Ch.",
+          "character": null,
+          "relation": "organizer",
+          "note": "author"
+        },
+        {
+          "name": "Ala",
+          "character": null,
+          "relation": "organizer",
+          "note": "ran the game, also played"
+        },
+        {
+          "name": "Roni",
+          "character": null,
+          "relation": null,
+          "note": null
+        }
+      ],
+      "attendee_count": 3,
+      "photos": [
+        {
+          "src": "media/2026-05-22-tajemnica-klanu-brokvar/01.jpg",
+          "caption": "The clan gathered by candlelight, furs and axe at the ready",
+          "credit": "Malum Music Photography",
+          "focus": "60% 35%",
+          "cover": true
         }
       ]
     },
@@ -2451,7 +2543,15 @@ window.WRAPPED_DATA = {
         }
       ],
       "attendee_count": 6,
-      "photos": []
+      "photos": [
+        {
+          "src": "media/2026-11-22-nienawistna-osemka/01.jpg",
+          "caption": "Waiting in the red glow, candles burning low.",
+          "credit": "Klaudia Toruń",
+          "focus": "50% 25%",
+          "cover": true
+        }
+      ]
     }
   ]
 };

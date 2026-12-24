@@ -42,3 +42,7 @@ attendees:
   - { name: "Marta O." }
   - { name: "Przem" }
 
+
+# ── Photos ───────────────────────────────────────────────────
+photos:
+  - { file: photos/01.png, caption: "Waiting in the red glow, candles burning low.", credit: "Klaudia Toruń", focus: "50% 25%", cover: true }
